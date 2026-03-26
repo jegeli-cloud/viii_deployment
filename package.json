@@ -1,14 +1,17 @@
 {
   "name": "software-testing-assignment",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Testing a library",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jegeli-cloud/viii_deployment.git"
+  },
+  "license": "MIT",
+  "author": "Eemeli Mäkinen",
   "type": "module",
+  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no tests are implemented yet \" && exit 1"
   },
-  "author": "",
-  "license": "MIT",
-  "dependencies": {},
   "devDependencies": {}
 }
