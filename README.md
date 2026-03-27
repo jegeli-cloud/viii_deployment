@@ -1,6 +1,15 @@
-# Student template
+# AT00BY10-3012 Exercise #7
 
-## Purpose of this repository
+In this repo I implement unit tests for a small library.
+- Chose to use jest 29.7.0 for testing
+- Using GitHub actions and Coveralls to track test coverage
+
+See documentation.pdf for full explanation
+
+---
+### Original Student template VVVVVV
+
+### Purpose of this repository
 
 This is a project template for students participating in Software Testing course
 at LAB University of Applied Sciences.

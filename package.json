@@ -11,7 +11,17 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no tests are implemented yet \" && exit 1"
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --collectCoverage"
   },
-  "devDependencies": {}
+  "jest": {
+    "transform": {},
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/.internal/**"
+    ]
+  },
+  "devDependencies": {
+    "@jest/globals": "^29.7.0",
+    "jest": "^29.7.0"
+  }
 }
