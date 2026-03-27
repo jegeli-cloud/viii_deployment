@@ -6,6 +6,10 @@ In this repo I implement unit tests for a small library.
 
 See documentation.pdf for full explanation
 
+## Coveralls coverage badge
+
+[![Coverage Status](https://coveralls.io/repos/github/jegeli-cloud/viii_deployment/badge.svg?branch=main)](https://coveralls.io/github/jegeli-cloud/viii_deployment?branch=main)
+
 ---
 ### Original Student template VVVVVV
 
