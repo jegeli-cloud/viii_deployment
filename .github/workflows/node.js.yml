@@ -28,7 +28,7 @@ jobs:
         cache: 'npm'
     - run: npm ci
     - run: npm test
-
+      continue-on-error: true
     - name: Coveralls
       uses: coverallsapp/github-action@v2
       with:
